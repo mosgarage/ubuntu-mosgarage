@@ -1,7 +1,7 @@
 services:
   devcontainer:
-    container_name: devcontainer
-    hostname: devcontainer
+    container_name: ubuntu
+    hostname: ubuntu
     build:
       context: .
       dockerfile: Dockerfile
@@ -28,10 +28,10 @@ services:
       - DOCKER_ALLOWS_NON_ROOT=true
       - CONDA_AUTO_ACTIVATE_BASE=true
     ports:
-      - "2222:22"
+      - "22:22"
     volumes:
       - ./data:/mnt/data
       - /var/run:/mnt/host/var/run
-      - /home/officialmofabs/workspaces:/home/ubuntu/workspaces
+      - /home/ubuntu/workspaces:/home/ubuntu/workspaces
     network_mode: bridge
     restart: unless-stopped

@@ -1,4 +1,4 @@
-ARG base=ubuntu:20.04
+ARG base=ubuntu:24.04
 FROM "${base}"
 
 # Initialize build
